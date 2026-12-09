@@ -1,0 +1,68 @@
+:root { font-synthesis: none; text-rendering: optimizeLegibility; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f4f6f9; color: #182230; font-size: 15px; }
+.shell { min-height: 100vh; display: grid; grid-template-columns: 250px 1fr; }
+.side { background: #fff; border-right: 1px solid #e7ebf0; padding: 26px 16px; display: flex; flex-direction: column; gap: 8px; }
+.brand { font-weight: 800; font-size: 22px; color: #1769aa; padding: 4px 12px 24px; }
+.brand span { color: #25364a; }
+.nav { border: 0; background: transparent; text-align: left; border-radius: 10px; padding: 14px 16px; color: #526174; font: inherit; font-weight: 600; cursor: pointer; }
+.nav.active, .nav:hover { background: #eaf3fb; color: #1769aa; }
+.main { padding: 30px 36px; min-width: 0; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 26px; }
+.title { font-size: 26px; font-weight: 750; margin: 0 0 5px; }
+.subtitle { color: #708094; margin: 0; }
+.panel { background: white; border: 1px solid #e5eaf0; border-radius: 14px; padding: 20px; margin-bottom: 18px; }
+.plan-wrap { width: 100%; overflow: auto; border: 1px solid #edf0f4; border-radius: 10px; }
+.plan { border-collapse: separate; border-spacing: 0; width: 100%; table-layout: fixed; font-size: 13px; }
+.plan th, .plan td { border-bottom: 1px solid #edf0f4; padding: 10px 8px; text-align: center; vertical-align: middle; white-space: nowrap; }
+.plan th { background: #f6f8fa; color: #4f5f72; font-weight: 700; }
+.plan thead th { position: sticky; top: 0; z-index: 4; }
+.plan .plan-product-head, .plan .plan-product-cell { position: sticky; left: 0; background: #fff; z-index: 3; }
+.plan .plan-product-head { background: #f6f8fa; z-index: 6; }
+.plan tbody .plan-product-cell { text-align: left; padding: 12px 16px; }
+.plan .plan-initial-head, .plan .plan-initial-cell { position: sticky; left: 230px; background: #fff; z-index: 3; }
+.plan .plan-initial-head { background: #f6f8fa; z-index: 6; }
+.plan thead .plan-product-head, .plan thead .plan-initial-head { text-align: center; padding: 14px 12px; }
+.plan .plan-week-head { text-align: center; background: #eaf3fb; color: #24577e; }
+.plan thead tr:first-child th:nth-child(2n + 3) { background-color: #eaf3fb; }
+.plan thead tr:first-child th:nth-child(2n + 4) { background-color: #dcebf8; }
+.plan thead tr:nth-child(2) th:nth-child(8n + 1),
+.plan thead tr:nth-child(2) th:nth-child(8n + 2),
+.plan thead tr:nth-child(2) th:nth-child(8n + 3),
+.plan thead tr:nth-child(2) th:nth-child(8n + 4) { background-color: #f5f9fc; }
+.plan thead tr:nth-child(2) th:nth-child(8n + 5),
+.plan thead tr:nth-child(2) th:nth-child(8n + 6),
+.plan thead tr:nth-child(2) th:nth-child(8n + 7),
+.plan thead tr:nth-child(2) th:nth-child(8n + 8) { background-color: #edf4fa; }
+.plan tbody td:nth-child(8n + 3),
+.plan tbody td:nth-child(8n + 4),
+.plan tbody td:nth-child(8n + 5),
+.plan tbody td:nth-child(8n + 6) { background-color: #fbfdff; }
+.plan tbody td:nth-child(8n + 7),
+.plan tbody td:nth-child(8n + 8),
+.plan tbody td:nth-child(8n + 9),
+.plan tbody td:nth-child(8n + 10) { background-color: #f1f6fb; }
+.plan tbody td:nth-child(4n + 3),
+.plan thead tr:nth-child(2) th:nth-child(4n + 1) { border-left: 2px solid #dbe4ec; }
+.plan .plan-need-head, .plan .plan-order-head, .plan .plan-transit-head, .plan .plan-balance-head { font-size: 12px; }
+.plan .plan-input-cell { padding: 8px 6px; }
+.plan .plan-input-cell .mantine-NumberInput-root { margin-inline: auto; }
+.plan .plan-input-cell input { font-size: 13px; padding-inline: 6px; }
+.plan .plan-balance-cell { font-size: 14px; }
+.balance { font-weight: 800; color: #14633e; }
+.balance.low { color: #b42318; }
+.product-name { font-weight: 700; overflow: hidden; text-overflow: ellipsis; }
+.empty { text-align: center !important; padding: 48px !important; color: #76869a; }
+.actions { display: flex; gap: 8px; }
+.muted { color: #718096; }
+.section-title { font-size: 18px; font-weight: 700; margin: 0 0 14px; }
+.need-card { height: 100%; transition: box-shadow .15s ease, border-color .15s ease; }
+.need-card:hover { border-color: #9cc4e4; box-shadow: 0 4px 14px #18334d12; }
+.needs-empty { background: #f8fafc; border-radius: 10px; }
+@media (max-width: 900px) {
+  .shell { grid-template-columns: 1fr; }
+  .side { flex-direction: row; overflow: auto; padding: 12px; }
+  .brand { padding: 12px; }
+  .main { padding: 20px; }
+  .nav { white-space: nowrap; }
+}
